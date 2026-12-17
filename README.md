@@ -93,7 +93,7 @@ That's all: the options appear under your comment forms. Or click around [Halyar
 
 ## Requirements
 
-- WordPress 7.0 or later (tested up to 7.1)
+- WordPress 7.0 or later (tested up to 7.2)
 - PHP 8.2 or later
 - MySQL or MariaDB, or SQLite through the official integration plugin
 - A way to send email: most sites need an SMTP plugin or a transactional email service

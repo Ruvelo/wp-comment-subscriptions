@@ -403,6 +403,5 @@ final class Command
     public static function stop(string $message): never
     {
         WP_CLI::error($message);
-        exit(1);
     }
 }

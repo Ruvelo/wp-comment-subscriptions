@@ -77,7 +77,7 @@ final class PostBox
         if (! isset($_POST['_ruvelo_cs_post_nonce']) || ! wp_verify_nonce(sanitize_key(wp_unslash($_POST['_ruvelo_cs_post_nonce'])), 'ruvelo_cs_post_'.$postId)) {
             return;
         }
-        if (wp_is_post_revision($postId) || ! current_user_can(Settings::CAP) || ! current_user_can('edit_post', $postId)) {
+        if ($postId < 1 || wp_is_post_revision($postId) || ! current_user_can(Settings::CAP) || ! current_user_can('edit_post', $postId)) {
             return;
         }
         if (! empty($_POST['ruvelo_cs_disabled'])) {
